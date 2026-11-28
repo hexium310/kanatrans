@@ -21,7 +21,7 @@ version = "0.2.7"
 path = "crates/adapter"
 
 [workspace.dependencies.anyhow]
-version = "1.0.104"
+version = "1.0.105"
 
 [workspace.dependencies.clap]
 version = "4.6.10"
