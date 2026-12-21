@@ -37,7 +37,7 @@ path = "crates/phoneme"
 version = "2.0.21"
 
 [workspace.dependencies.serde]
-version = "1.0.229"
+version = "1.0.230"
 features = ["derive"]
 
 [workspace.dependencies.pretty_assertions]
